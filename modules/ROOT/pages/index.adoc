@@ -1,0 +1,7 @@
+= Home
+:description: Official FindIT CT User Manual.
+:keywords: FindIT CT, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment
+
+== Welcome to the FindIT CT User Manual
+
+This documentation serves as the official resource for Connecticut libraries using the FindIT CT system. Created and maintained by EquinoxOLI and Bibliomation staff.

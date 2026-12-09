@@ -1,0 +1,29 @@
+site:
+  title: FindIT CT User Manual
+  start_page: docs::index.adoc
+  url: https://localhost:8082
+
+content:
+  sources:
+    - url: .
+      branches: [HEAD]
+      tags: ["rel_*"]
+      worktrees: true
+
+ui:
+  bundle:
+    url: https://github.com/FindIT-CT/findit-antora-ui/releases/latest/download/ui-bundle.zip
+    snapshot: true
+
+urls:
+  latest_version_segment: latest
+  latest_version_segment_strategy: redirect:to
+  redirect_facility: static
+
+runtime:
+  fetch: true
+
+antora:
+  extensions:
+  - require: '@antora/lunr-extension'
+    index_latest_only: true

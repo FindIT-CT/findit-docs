@@ -1,0 +1,8 @@
+name: docs
+title: FindIT CT User Manual
+version: ff-12.0
+# nav:
+#   - modules/<module-name>/nav.adoc
+asciidoc:
+  attributes:
+    experimental: true

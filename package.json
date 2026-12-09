@@ -1,0 +1,24 @@
+{
+  "name": "findit-ct-docs",
+  "version": "ff-12.0",
+  "description": "Antora documentation site for the FindIT CT User Manual.",
+  "main": "gulpfile.js",
+  "scripts": {
+    "start": "gulp preview",
+    "build": "npm run build:production",
+    "build:production": "cross-env URL=https://docs.biblio.org antora --redirect-facility httpd antora-playbook.yml && npm run postbuild:httpd404",
+    "build:test": "antora --redirect-facility httpd antora-playbook.yml && npm run postbuild:httpd404",
+    "build:dev": "cross-env URL=https://localhost:8082 antora --redirect-facility static antora-playbook.yml",
+    "postbuild:httpd404": "node scripts/write-htaccess-error-document.js"
+  },
+  "dependencies": {
+    "@antora/cli": "^3.1.15",
+    "@antora/lunr-extension": "^1.0.0-alpha.13",
+    "@antora/site-generator": "^3.1.15",
+    "cross-env": "^7.0.3",
+    "gulp": "^5.0.1",
+    "gulp-connect": "^5.7.0"
+  },
+  "author": "Bibliomation, Inc.",
+  "license": "ISC"
+}
