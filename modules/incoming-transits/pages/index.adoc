@@ -1,3 +1,33 @@
 = Incoming Transits
 :description: Official FindIT CT Incoming Transits User Manual.
 :keywords: FindIT CT, Incoming Transits, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment
+
+The Incoming Transits tab will show you transits coming into your library from other libraries. There are two subtabs, *ILLs For My Patrons* and *My Returns*.
+
+== ILLs for My Patrons
+
+The *ILLs For My Patrons* subtab shows a grid of items that have been sent and are in route for your patrons.  By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the same request from the borrowing library's perspective.
+
+.Incoming Transits screen showing the ILLs for My Patrons subtab from the borrowing library's perspective
+image::incoming-transits/ills-for-my-patrons.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See the <<Single Scan>> section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+To perform actions from the For My Patrons tab, select the checkbox(es) of the item(s) you wish to perform an action on. Click the checkmark at the upper left of the grid to select all visible items. 
+
+Click the *Actions* menu in the upper right corner and select your desired action, or right-click in a grid row to see the Actions menu.
+
+The only available action in this grid is *Cancel Requests*. Since the item is already in transit to your library, when the item arrives you will need to scan it into Single Scan to send the item along to its next location.
+
+== My Returns
+
+The *My Returns* subtab shows a grid of items that have been lent to other libraries and are on their way back to your library. By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the same request from the lending library's perspective.
+
+.Incoming Transits screen showing the My Returns subtab from the perspective of the lending library
+image::incoming-transits/my-returns.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.

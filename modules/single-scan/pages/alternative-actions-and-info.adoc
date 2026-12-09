@@ -1,0 +1,101 @@
+== Alternative Actions & Information
+
+The Single Scan tab can give you additional information about a request and/or an item, and can also allow you to take alternative actions.
+
+=== Alternative Actions in Single Scan
+Occasionally, you will scan an item in Single Scan that is in a non-ideal or uncommon state. This can include:
+
+- Receiving an item that you neither own nor for which you have a current request.
+- Receiving an item that you own and lent out, but the borrowing library did not complete the receiving and/or check out process correctly.
+- Receiving an item that you own lent out, but the borrowing library did not complete the check in process correctly.
+- Checking in an item that you borrowed which has an immediate next request on it at your library.
+
+Single Scan will always try to present you with a logical option for the item in hand.
+
+If you receive an item that you don't own, and for which you don't have a current request, you will be prompted to send the item home.
+
+image::single-scan/send-item-home.png[The Single Scan screen showing the option to send item home]
+
+If you receive an item that you own and lent out, but the borrowing library did not complete the receiving and/or check out process correctly, Single Scan will walk you through the steps to perform the ILL remotely. This starts with *Begin ILL for Borrower* to check the item out to the borrower (which will ensure that you get a circulation statistic for the item), and then will prompt you to complete the ILL by using *Receive Returning ILL* which returns the item to a Reshelving status at your library.
+
+image::single-scan/begin-ill-for-borrower.png[The Single Scan screen showing the option to begin ILL for borrower]
+
+If you receive an item that you own and lent out, but the borrowing library did not complete the check in process correctly, Single Scan will prompt you to Complete ILL for Borrower which will return the item to a Reshelving status at your library.
+
+image::single-scan/complete-ill-for-borrower.png[The Single Scan screen showing the option to complete ILL for borrower]
+
+=== Additional Request and Item Information
+
+Given an item barcode, the Single Scan tab will display information about the item and the current request associated with that barcode. There are four sections which display as follows (clockwise from top left): *Item Details*, *Transaction Details*, *Capture Rejections*, and *ILL Blocks for Copy*.
+
+image::single-scan/additional-information.png[This image illustrates the additional request and item information available from the Single Scan screen]
+
+==== Item Details 
+.shows the following information:
+Barcode::
+the barcode of the item
+Status::
+the status of the item (Available, Checked Out, In Transit, etc.)
+Owning Lib::
+ the library that owns the item 
+Title::
+the title associated with the item - the hyperlinked title will open a new tab with a staff catalog view of the title
+Author::
+the author associated with the item
+Call Number::
+the call number associated with the item
+Fulfillment Bib ID::
+the bibliographic ID that Fulfillment uses to identify the record
+Remote ILS Bib ID:: 
+The bibliographic ID from the original (owning) ILS
+
+==== Transaction Details
+.shows the following information:
+Requesting Patron::
+the name of the patron placing the request
+ - If you have a live connection to the source ILS, this will show the patron's name
+- If you do not have a live connection to the source ILS, this will show the staff proxy account name
+Patron Barcode::
+the barcode of the patron placing the request
+- If you have a live connection to the source ILS or entered a patron barcode at the time of request, this will show the patron’s barcode
+- If you do not have a live connection to the source ILS, this will show the staff proxy account barcode
+Requesting Library::
+the library which initiated the request
+Pickup Library:: 
+the library where the requested item will be sent for pickup
+Request Date::
+the date the request was placed
+Capture Date::
+the date the item was “captured” for this request.\
+- A capture is when a specific item is scanned & associated with a specific request.
+ILL Shelf Date::
+the date the item was put on the hold shelf for a patron
+
+==== ILL Blocks for Copy
+
+This section shows any current or former hold blocks on the item. If there are no hold blocks on the copy, you will not see this section.
+
+A block happens when Disallow item for requests has been set on an item. This list shows the date of the block, the staff member who set the block, the reason for the block, and whether the block is for one request or all requests. If the block is for a single request, the request ID will show in parentheses.
+
+Block reasons and their display values are as follows:
+
+Policy::
+policy
+Targeted Copy or Equivalent Not Found::
+not found
+Incorrectly Targeted or Incorrect Copy::
+incorrect target
+Other Reasons::
+other
+
+===== Allow for Requests
+
+If the block is for all holds, and it is an item you own, you can select the Allow for requests action in the upper right of the Single Scan interface to reallow requests on that item.
+
+image::single-scan/allow-for-requests.png[Single Scan screen showing the option to Allow for requests on an item that was previously disallowed]
+
+==== Capture Rejections 
+
+This section shows a list of times a request has been retargeted, whether through staff action or due to the retarget interval expiring. The retarget interval is set by your administrator, and after it elapses, a non-captured request will try to find another item. The retarget interval is to ensure that even if action is not taken on a request, the request will still try to find another item.
+
+The Capture Rejections list is sorted descending by date, and shows the location, barcode, and date of any retargets. If there have not been any rejections on this request, you will not see this section.

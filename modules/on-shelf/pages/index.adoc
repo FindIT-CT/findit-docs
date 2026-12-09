@@ -1,3 +1,33 @@
 = On Shelf
 :description: Official FindIT CT On Shelf User Manual.
 :keywords: FindIT CT, On Shelf, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment
+
+The *On Shelf* tab will show you items currently on the holds shelf. Items on the holds shelf have been received at their pickup location and are ready for patron pickup. There are two subtabs, For *My Patrons* and *At Other Libraries*.
+
+== For My Patrons
+
+The *For My Patrons* subtab shows a grid of items that have been borrowed by your patrons and are on the holds shelf and available for pickup. By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the same request from the borrowing library's perspective.
+
+.On Shelf screen showing the Form My Patrons subtab from the perspective of the borrowing library
+image::on-shelf/for-my-patrons.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+Click the *Actions* menu in the upper right corner and select your desired action, or right-click in a grid row to see the Actions menu.
+
+The only available action in this grid is *Checkout Item* - this will check the item out to your patron. It is preferable to use the <<Single Scan>> interface for this action.
+
+== At Other Libraries
+
+The *At Other Libraries* subtab shows a grid of items that have been loaned by your library and are on the holds shelf and available for pickup for other libraries' patrons. By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the request from the lending library's perspective.
+
+.On Shelf screen showing the At Other Libraries subtab from the lending library's perspective
+image::on-shelf/at-other-libraries.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+There are no actions available from this grid.
