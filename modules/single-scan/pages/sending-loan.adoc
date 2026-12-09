@@ -1,0 +1,14 @@
+== Sending a Loan
+
+Scan your item in the entry box. You shouldn't need to click go if you are using a barcode scanner. If you are using keyboard entry, type the barcode and click Go.
+
+Fulfillment will retrieve the loan information for your item. If the loan is for a patron at a Connector library, you will see the patron name and barcode. Loans for non-Connector libraries will show the proxy name and barcode.
+
+.The Single Scan screen showing a potential outgoing ILL request
+image::single-scan/capture-outgoing-ill.png[]
+
+For this item, the next action is *Capture Outgoing ILL* and this action is focused. Alternative actions for this request can be seen to the right and include Disallow item for requests, Retarget Request, Capture Item, and Print Details. 
+
+Click *Capture Outgoing ILL*, or simply press the enter key or spacebar key to complete the focused action.
+
+The screen will update to show the item being placed in transit. 

@@ -1,0 +1,77 @@
+= Introduction
+
+== General Conventions
+
+There are a few conventions followed within the Fulfillment staff interfaces.
+
+- Fulfillment is supported for the Chrome and Firefox browsers.
+- Occasionally, links will open in a new browser tab. Make sure your browser is configured to allow pop-ups from your Fulfillment URL.
+   * Columns in grids have several options:
+   * You can click the header of a column to sort it ascending or descending.
+   *	You can add or remove columns by using the gear icon in the upper-right of the grid.
+   *	You can filter certain columns by selecting the filter button visible at the top of filterable columns.
+- Actions in each information grid are available either via the Actions button or by right-clicking on a grid row.
+- All grids have a right-click action for *Copy to Clipboard* which will allow you to copy data from a selected row.
+- A hyperlinked barcode number will open the request in the *Single Scan* interface, and will show details of the request, as well as the next action for that request.
+- A hyperlinked title will show you a staff view of the bibliographic record and holdings information.
+- Some interfaces permit actions to be taken on multiple requests at once. Check the box to the left of each request you want to include in the action.
+
+== Registering a Workstation and Logging In
+
+The first time you log in, you will need to register a workstation. Please refer to the username, password, and workstation name given to you by your administration. Log in with your username and password, and this will take you to the register workstation interface.
+
+Select your location from the dropdown, and enter *staff* in lowercase letters for your workstation name. Click *Register*. If you get a message that says “This workstation is already in use,” you can click through that - it's OK to reuse a workstation name in this context.
+
+.Select library and enter workstation name
+image::introduction/register-workstation1.png[]
+
+Next, select *Use Now*.
+
+.Select Use Now after workstation is registered
+image::introduction/register-workstation-2.png[]
+
+You will be redirected to the login screen, where you will log in again with your username and password. You should only need to register a workstation the first time you log in in a specific browser.
+
+Log in using your username, password, and registered workstation. If you would like to see your password, you can click the reveal icon to the right of the password field.
+
+.Log using your username, password, and workstation
+image::introduction/login.png[]
+
+When you log in, you will be taken to the home screen. From the home screen, you have several links, including:
+
+- *ILL Processing* - This takes you to the ILL Management interface, where all of your request processing takes place.
+- *Pending Requests* - This takes you to the ILL Management interface with the Pending Requests - Requests By My Patrons subtab selected.
+- *ILL Pull List* - This opens a full version of the pull list, with several options to filter by pickup library and shelving location.
+- *Bibliographic Search* - This will open a new tab and take you to the catalog where you can search and place ILL requests.
+- *Fulfillment Documentation* - This will open a link in a new tab to this documentation.
+- *Workstation Administration* - This gives you a few workstation options, including disabling sounds; registering another workstation; and a few other settings.
+
+.Fulfillment Home Screen
+image::introduction/splash-screen.png[]
+
+At the top-left is the home button. From all places in the interface except the catalog, you can click this icon to return to this home screen. At the top-right your login and workstation are displayed, as well as a menu to adjust the display modes - light mode, dark mode, and auto are available. Also at the top right is a user icon linking to a menu to change the operator, log out, a link to tell you about the software, and a link to show you available shortcuts.
+
+=== Management Interface Overview
+
+Starting from the splash screen, you will select *ILL Management* to open the management interface. This is where all of your request processing will take place. This will open to the *Single Scan* interface by default.
+
+.Select page or Jump to page menu at the top right
+image::introduction/select-page-menu.png[]
+
+At the top-right is a bar that will allow you to jump directly to a specific tab within this interface. 
+
+Below that is a link to *Search the Catalog*, which will open a new tab and take you to the catalog where you can search and place ILL requests.
+
+Along the left side of the management interface are links for the following:
+
+- Single Scan
+- Pending Requests
+- Incoming Transits
+- Outgoing Transits
+- On Shelf
+- Currently Circulating
+
+These interfaces are described in greater detail in future chapters.
+
+.ILL Management screen
+image::introduction/ill-management.png[]

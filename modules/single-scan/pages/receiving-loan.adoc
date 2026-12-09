@@ -1,0 +1,19 @@
+== Receiving a Loan
+
+To receive requests, use the same Single Scan tab and scan or type your barcode in the entry box.
+
+Fulfillment will retrieve the loan information. If the loan is for a patron at a Connector library, you will see the patron name and barcode. Loans for non-Connector libraries will show the proxy name and barcode.
+
+In this example, *Capture Incoming ILL* is the default action. Alternative actions include Cancel Request, Receive Item, Retarget Request, and Print Details. 
+
+.The Single Scan screen showing a potential incoming ILL request
+image::single-scan/capture-incoming-ill.png[]
+
+The screen will update to show that the item is on the Holds Shelf, and change the next default action to *Checkout ILL*. 
+
+.The Single Scan screen showing a request that is ready to check out
+image::single-scan/checkout-ill.png[]
+
+Click *Checkout ILL* or simply press the enter key or spacebar key to complete the focused action. Alternative actions here include Cancel Request, Check Out, Retarget Request, and Print Details.
+
+For Connector-enabled libraries, the Checkout action will send a command to the local ILS to check the item out to the patron in the ILS.

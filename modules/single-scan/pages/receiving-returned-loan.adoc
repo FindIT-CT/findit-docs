@@ -1,0 +1,15 @@
+== Receiving a Returned Loan
+
+To receive a returned loan, use the same Single Scan tab and scan or type your barcode in the entry box.
+
+Fulfillment will retrieve the loan information. *Receive Returning ILL* is the default action. Alternative actions include Disallow item for request, Abort Transit, Receive Item, and Print Details.
+
+.The Single Scan screen showing a returned request that is ready to be received
+image::single-scan/receive-returning-ill.png[]
+
+Click Receive Returning ILL, or simply press the enter key or spacebar key to complete the focused action.
+
+The screen will update to show that the item is now in reshelving and the transaction is closed
+
+.The Single Scan screen showing a completed request
+image::single-scan/transaction-closed.png[]

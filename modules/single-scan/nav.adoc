@@ -1,1 +1,7 @@
 * xref:index.adoc[Single Scan]
+** xref:sending-loan.adoc[Sending a Loan]
+** xref:receiving-loan.adoc[Receiving a Loan]
+** xref:returning-loan.adoc[Returning a Loan]
+** xref:receiving-returned-loan.adoc[Receiving a Returned Loan]
+** xref:alternative-barcode-capture.adoc[Alternative Barcode Capture]
+** xref:alternative-actions-and-info.adoc[Alternative Actions and Information]
