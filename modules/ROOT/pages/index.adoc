@@ -2,6 +2,9 @@
 :description: Official FindIT CT User Manual.
 :keywords: FindIT CT, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment
 
+.FindIT CT Logo
+image::findit-logo.webp[FindIT CT Logo, width=400]
+
 == Welcome to the FindIT CT User Manual
 
-This documentation serves as the official resource for Connecticut libraries using the FindIT CT system. Created and maintained by EquinoxOLI and Bibliomation staff.
+FindIT CT provides a streamlined browser-based staff interface for library staff to move items through the ILL workflow. The interface for staff can be found at https://finditct.org/eg/staff/home. Staff with the appropriate permissions will be able to log in to place, edit, and manage requests. Permissions include `STAFF_LOGIN`, `VIEW_CIRCULATIONS`, and other appropriate holds and circulation permissions. Staff accounts will also need a working location assigned that matches their workstation location.

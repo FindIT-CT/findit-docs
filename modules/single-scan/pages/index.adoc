@@ -1,0 +1,3 @@
+= Single Scan
+:description: Official FindIT CT Single Scan User Manual.
+:keywords: FindIT CT, Single Scan, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment

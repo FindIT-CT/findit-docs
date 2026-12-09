@@ -1,8 +1,15 @@
 name: docs
 title: FindIT CT User Manual
 version: ff-12.0
-# nav:
-#   - modules/<module-name>/nav.adoc
+nav:
+  - modules/ROOT/nav.adoc
+  - modules/single-scan/nav.adoc
+  - modules/pending-requests/nav.adoc
+  - modules/incoming-transits/nav.adoc
+  - modules/outgoing-transits/nav.adoc
+  - modules/on-shelf/nav.adoc
+  - modules/currently-circulating/nav.adoc
+  - modules/search-and-request/nav.adoc
 asciidoc:
   attributes:
     experimental: true

@@ -1,0 +1,3 @@
+= On Shelf
+:description: Official FindIT CT On Shelf User Manual.
+:keywords: FindIT CT, On Shelf, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment

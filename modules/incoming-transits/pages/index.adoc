@@ -1,0 +1,3 @@
+= Incoming Transits
+:description: Official FindIT CT Incoming Transits User Manual.
+:keywords: FindIT CT, Incoming Transits, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment

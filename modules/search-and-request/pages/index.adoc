@@ -1,0 +1,3 @@
+= Searching and Placing Requests
+:description: Official FindIT CT Searching and Placing Requests User Manual.
+:keywords: FindIT CT, Searching and Placing Requests, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment, Circulation

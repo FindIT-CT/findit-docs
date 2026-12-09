@@ -1,0 +1,3 @@
+= Outgoing Transits
+:description: Official FindIT CT Outgoing Transits User Manual.
+:keywords: FindIT CT, Outgoing Transits, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment

@@ -1,0 +1,3 @@
+= Pending Requests
+:description: Official FindIT CT Pending Requests User Manual.
+:keywords: FindIT CT, Pending Requests, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment

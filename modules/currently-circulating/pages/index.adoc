@@ -1,0 +1,3 @@
+= Currently Circulating
+:description: Official FindIT CT Currently Circulating User Manual.
+:keywords: FindIT CT, Currently Circulating, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment, Circulation
