@@ -4,6 +4,7 @@
 
 The Pending Requests tab includes sub-tabs *Requests by My Patrons* and *Requests From Other Libraries*. The Requests From Other Libraries tab also includes the *Printable Pull List*.
 
+[#requests-by-my-patrons]
 == Requests by My Patrons
 
 This displays a grid showing current requests for patrons of your library (and any child libraries in your hierarchy). By default this grid is ordered by Request ID (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing a request from the borrowing library's perspective.
@@ -11,7 +12,7 @@ This displays a grid showing current requests for patrons of your library (and a
 .Pending Requests screen showing the Requests by My Patrons tab
 image::pending-requests/requests-by-my-patrons.png[]
 
-Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
 
 Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
 
@@ -36,7 +37,7 @@ This displays a grid showing current requests for patrons of your library (and a
 image::pending-requests/requests-from-other-libraries.png[Pending Requests screen showing Requests from Other Libraries tab. These are the same requests shown in the previous screenshot, from the lending library's perspective.]
 
 
-Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
 
 Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
 
@@ -71,7 +72,7 @@ Other Reasons:: Another reason not specified above
 
 If you only want to block this specific ILL request, but allow the item to be retargeted in the future, make sure the *Block item for all requests checkbox* is unchecked. If you wish to permanently block an item from being targeted for ILL requests, check the *Block item for all requests* checkbox.
 
-Once you have selected your reason and appropriate checkbox value, click *Block Item*. If you wish to exit without making any changes, click *Cancel*. In the future, if you wish to reallow an item for requests, you can make this change from the <<Single Scan>> interface. This is described in detail in the <<Allow for Requests>> section.
+Once you have selected your reason and appropriate checkbox value, click *Block Item*. If you wish to exit without making any changes, click *Cancel*. In the future, if you wish to reallow an item for requests, you can make this change from the xref:single-scan:index.adoc[Single Scan] interface. This is described in detail in the xref:single-scan:alternative-actions-and-info.adoc#allow-for-requests[Allow for Requests] section.
 
 === Pull List
 

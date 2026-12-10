@@ -11,7 +11,7 @@ The *ILLs For My Patrons* subtab shows a grid of items that have been sent and a
 .Incoming Transits screen showing the ILLs for My Patrons subtab from the borrowing library's perspective
 image::incoming-transits/ills-for-my-patrons.png[]
 
-Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See the <<Single Scan>> section).
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See the xref:single-scan:index.adoc[Single Scan] section).
 
 Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
 
@@ -28,6 +28,6 @@ The *My Returns* subtab shows a grid of items that have been lent to other libra
 .Incoming Transits screen showing the My Returns subtab from the perspective of the lending library
 image::incoming-transits/my-returns.png[]
 
-Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See the xref:single-scan:index.adoc[Single Scan] section).
 
 Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.

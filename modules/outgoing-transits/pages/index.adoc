@@ -11,7 +11,7 @@ The ILLs to Other Libraries subtab shows a grid of items that have been lent to 
 .Outgoing Transits screen showing the ILLs to Other Libraries subtab from the lending library perspective
 image::outgoing-transits/ills-to-other-libraries.png[]
 
-Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
 
 Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
 
@@ -26,7 +26,7 @@ The Returns to Other Libraries subtab shows a grid of items that had been borrow
 .Outgoing ILLs screen showing the Returns to Other Libraries subtab from the borrowing library's perspective
 image::outgoing-transits/returns-to-other-libraries.png[]
 
-Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See <<Single Scan>> section).
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
 
 Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
 
