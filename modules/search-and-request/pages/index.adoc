@@ -17,11 +17,12 @@ image::search-catalog-place-request/basic-search.png[]
 
 In general, most of your search needs should be addressable in Basic Search.
 
-==Advanced Search
+== Advanced Search
 
 In *Advanced Search* you can construct a search across indexes and join search statements with Boolean operators. Each search statement allows you to select an index, a match operator, and then enter terms. You can add search statements with AND or OR operators. To add a new search statement, click *Add Search Row*. To remove a search statement, click the *X* at the end of the row.
 
 Match operators include the following:
+
 Contains::
 the selected search index contains the search term, including stemmed variants
 Does not contain::
@@ -43,7 +44,7 @@ by default this will sort by relevance, but you can also choose to sort by Title
 Limit to Available::
 this checkbox will only show results that are available. Please note that not all participants in your Fulfillment system may have real-time availability information.
 Group Formats and Editions::
-this checkbox will collect formats and editions of the same title and group them into a set, which allows the requestor to place a hold across all or selected members of the set. More information is below in the <<Place ILL Request>> section.
+this checkbox will collect formats and editions of the same title and group them into a set, which allows the requestor to place a hold across all or selected members of the set. More information is below in the xref:#placing-a-request[Placing a Request] section.
 
 Advanced Search also includes *Numeric Search* and *Expert Search* options.
 
@@ -86,6 +87,7 @@ image::search-catalog-place-request/search-results.png[]
 
 On the left hand side of the screen are several post-search refinement options, including the ability to change results sorting as well as limit the search results set by author, series, genre, or subject.
 
+[#placing-a-request]
 == Placing a Request
 
 If there are copies available to request, you will see the *Place ILL Request* button on the right side of each title result. Click this button to go to the request form.
@@ -128,4 +130,4 @@ Click *Submit* to place your request. You will get either a confirmation message
 .Message showing ILL Request was successfully placed for Lirael, daughter of the Clayr
 image::search-catalog-place-request/request-successfully-placed.png[]
 
-Once a request is successfully placed it will be visible in the *Pending Requests* → *<<Requests for My Patrons>>* interface.
+Once a request is successfully placed it will be visible in the *Pending Requests* → *xref:pending-requests:index.adoc#requests-by-my-patrons[Requests by My Patrons]* interface.

@@ -88,6 +88,7 @@ incorrect target
 Other Reasons::
 other
 
+[#allow-for-requests]
 ===== Allow for Requests
 
 If the block is for all holds, and it is an item you own, you can select the Allow for requests action in the upper right of the Single Scan interface to reallow requests on that item.
