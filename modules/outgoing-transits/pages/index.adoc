@@ -1,3 +1,33 @@
 = Outgoing Transits
 :description: Official FindIT CT Outgoing Transits User Manual.
 :keywords: FindIT CT, Outgoing Transits, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment
+
+The Outgoing Transits tab will show you transits that have left your library and are on their way to another library. There are two subtabs, ILLs to Other Libraries and Returns to Other Libraries.
+
+== ILLs to Other Libraries
+
+The ILLs to Other Libraries subtab shows a grid of items that have been lent to other libraries by you and are on their way to the borrowing library. By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the same request from the lending library's perspective.
+
+.Outgoing Transits screen showing the ILLs to Other Libraries subtab from the lending library perspective
+image::outgoing-transits/ills-to-other-libraries.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+Click the *Actions* menu in the upper right corner and select your desired action, or right-click in a grid row to see the Actions menu.
+
+The only available action in this grid is *Abort Transit* - this will cancel the item's transit. If you abort a transit, you will need to return to *Single Scan* to either re-capture the item for ILL or retarget the request to another item. You should not use Abort Transit for an item that has physically left your location.
+
+== Returns to Other Libraries
+
+The Returns to Other Libraries subtab shows a grid of items that had been borrowed by your patron and are on their way back to their owning library.By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the same request from the borrowing library's perspective.
+
+.Outgoing ILLs screen showing the Returns to Other Libraries subtab from the borrowing library's perspective
+image::outgoing-transits/returns-to-other-libraries.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+There are no actions available from this grid.

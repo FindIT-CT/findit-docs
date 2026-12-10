@@ -1,0 +1,14 @@
+== Returning a Loan
+
+To return loans, use the same Single Scan tab and scan or type your barcode in the entry box.
+
+Fulfillment will retrieve the loan information. In this example, *Checkin ILL* is the default action. Alternative actions include Mark Lost, Check In, and Print Details. 
+
+.The Single Scan screen showing a request that is ready to check in
+image::single-scan/checkin-ill.png[]
+
+Click Checkin ILL, or simply press the enter key or spacebar key to complete the focused action.
+
+For Connector-enabled libraries, the Checkin action will send a command to the local ILS to check the item in and clear it off of the patron's local ILS account.
+
+The screen will update to show that the item is in transit back to its owning library.

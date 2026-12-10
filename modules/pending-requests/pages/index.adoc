@@ -1,3 +1,88 @@
 = Pending Requests
 :description: Official FindIT CT Pending Requests User Manual.
 :keywords: FindIT CT, Pending Requests, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment
+
+The Pending Requests tab includes sub-tabs *Requests by My Patrons* and *Requests From Other Libraries*. The Requests From Other Libraries tab also includes the *Printable Pull List*.
+
+[#requests-by-my-patrons]
+== Requests by My Patrons
+
+This displays a grid showing current requests for patrons of your library (and any child libraries in your hierarchy). By default this grid is ordered by Request ID (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing a request from the borrowing library's perspective.
+
+.Pending Requests screen showing the Requests by My Patrons tab
+image::pending-requests/requests-by-my-patrons.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+To perform actions from the Requests for My Patrons tab, select the checkbox(es) of the item(s) you wish to perform an action on. Click the checkmark at the upper left of the grid to select all visible items. 
+
+Click the *Actions* menu in the upper right corner and select your desired action, or right-click in a grid row to see the Actions menu.
+
+Available actions are: 
+
+Activate Request:: This will activate a previously suspended request, or activate a request that started in a suspended state due to configuration.
+Cancel Request:: This will cancel a request. If a request is cancelled from the Pending Requests tab, no further action is needed.
+Modify Request:: This allows details of the request to be modified, including suspending a request, changing a pickup library, setting an active date and/or expiration date, and other information.
+Print Request Details:: Opens a print dialog to print information about all requests on the page. Printout is configurable via template.
+Retarget Request:: This will attempt to find another item to fill the request. Note that if there are very few items, or if the selected item is still the “closest” one to fill the request, you may not see a change here.
+Show Request Details:: This will open a detailed view of the request. Select List View to return to the list. You can also see request details via Single Scan.
+Suspend Request:: This will suspend an active request. The request will remain suspended until it is activated. 
+
+== Requests from Other Libraries
+
+This displays a grid showing current requests for patrons of your library (and any child libraries in your hierarchy). By default this grid is ordered by Request ID (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the same request from the lending library's perspective.
+
+image::pending-requests/requests-from-other-libraries.png[Pending Requests screen showing Requests from Other Libraries tab. These are the same requests shown in the previous screenshot, from the lending library's perspective.]
+
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+To perform actions from the Requests from Other Libraries tab, select the checkbox(es) of the item(s) you wish to perform an action on. Click the checkmark at the upper left of the grid to select all visible items. 
+
+Click the *Actions* menu in the upper right corner and select your desired action, or right-click in a grid row to see the Actions menu.
+
+Available actions are: 
+
+Activate Request:: This will activate a previously suspended request, or activate a request that started in a suspended state due to configuration.
+Capture Item:: This will capture an item for an ILL and send it into transit to the borrowing library. It is preferable to use the Single Scan interface for this action.
+Disallow Requests:: This action will remove a specific barcode from being eligible for ILL lending, either temporarily or permanently.
+Print Request Details:: Opens a print dialog to print information about all requests on the page. Printout is configurable via template.
+Retarget Request:: This will attempt to find another item to fill the request. Note that if there are very few items, or if the selected item is still the “closest” one to fill the request, you may not see a change here.
+Show Request Details:: This will open a detailed view of the request. Select List View to return to the list. You can also see request details via Single Scan.
+Suspend Request:: This will suspend an active request. The request will remain suspended until it is activated. 
+
+=== Disallow Item For Requests
+
+If you receive a request for an item that you do not want to fill, you can select *Disallow item for requests* either from the Pending Requests interface, or from Single Scan.
+
+In either case, you will see a dialog:
+
+image::pending-requests/disallow-item-for-requests.png[Disallow from requests dialog box]
+
+Select a reason for your block. Reasons for an ILL block include:
+
+Policy:: Local policy prohibits lending this item
+Targeted Copy or Equivalent Not Found:: The item or an equivalent replacement item were not found on the shelf
+Incorrectly Targeted or Incorrect Copy:: The targeted copy is not associated with the requested title. In this case, you also want to check your most recent file export and/or contact your administrator or support provider.
+Other Reasons:: Another reason not specified above
+
+If you only want to block this specific ILL request, but allow the item to be retargeted in the future, make sure the *Block item for all requests checkbox* is unchecked. If you wish to permanently block an item from being targeted for ILL requests, check the *Block item for all requests* checkbox.
+
+Once you have selected your reason and appropriate checkbox value, click *Block Item*. If you wish to exit without making any changes, click *Cancel*. In the future, if you wish to reallow an item for requests, you can make this change from the xref:single-scan:index.adoc[Single Scan] interface. This is described in detail in the xref:single-scan:alternative-actions-and-info.adoc#allow-for-requests[Allow for Requests] section.
+
+=== Pull List
+
+In order to print a Pull List, select the *Print Full List* button. For a more sophisticated pull list interface, you can go to the *Home Screen* and select the *ILL Pull List* button.
+
+The *Print Full List* button will open a print dialog and print your pull list based on a template.
+
+From the more sophisticated pull list interface, you can filter by various shelving locations and pickup locations, and you also have more complex sorting options.
+
+.The Pull List interface, accessed from the home screen
+image::pending-requests/pull-list.png[]
+
+From this interface, the Print Full List button will print this list according to a template. You can also use the Gear Icon in the upper right and select either *Print Full Grid* or *Print Selected Rows* which will print out the view that you have configured here.

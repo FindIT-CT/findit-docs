@@ -1,0 +1,5 @@
+== Alternate Barcode Capture
+
+If library staff cannot find the specific copy listed on the Pull List, but can find another copy of that title, staff can use the Single Scan interface to scan the alternate copy as long as the alternate copy is part of the same record grouping. The alternate copy will be available for capture, and following its capture it will show as in transit to the borrowing library.
+
+From that point, the rest of the ILL process follows the steps noted in the previous sections (xref:single-scan:sending-loan.adoc[Sending a Loan]⟶xref:single-scan:receiving-loan.adoc[Receiving a Loan]⟶xref:single-scan:returning-loan.adoc[Returning a Loan] ⟶xref:single-scan:receiving-returned-loan.adoc[Receiving a Returned Loan]).

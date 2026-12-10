@@ -1,3 +1,133 @@
 = Searching and Placing Requests
 :description: Official FindIT CT Searching and Placing Requests User Manual.
 :keywords: FindIT CT, Searching and Placing Requests, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment, Circulation
+
+To place a request in Fulfillment, click the *Search the Catalog* link in the upper right corner of the Management Interface. This will open a new browser tab with a staff-focused view of your catalog, which includes all holdings from your consortium partners even if they are not lending these items.
+
+== Search Options
+
+There are three search options in Fulfillment: *Basic Search* (default), *Advanced Search*, and *Browse Search*.
+
+== Basic Search
+
+In *Basic Search* you can enter single or multiple search terms in the search box. Using the *Type* dropdown, you can select the index to search in: Keyword, Title, Journal Title, Author, Subject, or Series. Indexes are configured by your system administrator. In the Format dropdown you can select any one of a number of desired formats for your search. Format is drawn from MARC record fixed field data, and the collective groupings of “All books”, “All Music”, etc. are configured by your system administrator.
+
+.Basic search form showing a keyword search for all formats
+image::search-catalog-place-request/basic-search.png[]
+
+In general, most of your search needs should be addressable in Basic Search.
+
+== Advanced Search
+
+In *Advanced Search* you can construct a search across indexes and join search statements with Boolean operators. Each search statement allows you to select an index, a match operator, and then enter terms. You can add search statements with AND or OR operators. To add a new search statement, click *Add Search Row*. To remove a search statement, click the *X* at the end of the row.
+
+Match operators include the following:
+
+Contains::
+the selected search index contains the search term, including stemmed variants
+Does not contain::
+the selected search index does not contain the search term, including stemmed variants
+Contains phrase::
+the selected search index contains the entire phrase as a quote, i.e., adjacent works match exactly without stemming
+Matches exactly::
+the selected search index contains the precise search string, right- and left-anchored, excluding stemmed variants
+Starts with::
+the selected search index contains the search term(s) as a left-anchored search, akin to a browse search.
+
+In addition, you can select one or several filters to apply pre-search. Filters are primarily drawn from MARC record data. Filters drawn from MARC data include Item Type, Item Form, Language, Audience, Video Format, Bib Level, Literary Form, and Publication Year.
+
+Other filters include:
+Search Library::
+this will default to your library.
+Sort Results::
+by default this will sort by relevance, but you can also choose to sort by Title, Author, Publication Date, and (if configured) Popularity.
+Limit to Available::
+this checkbox will only show results that are available. Please note that not all participants in your Fulfillment system may have real-time availability information.
+Group Formats and Editions::
+this checkbox will collect formats and editions of the same title and group them into a set, which allows the requestor to place a hold across all or selected members of the set. More information is below in the xref:#placing-a-request[Placing a Request] section.
+
+Advanced Search also includes *Numeric Search* and *Expert Search* options.
+
+=== Numeric Search
+Numeric Search allows you to pick a numeric index and enter a search value. Available indexes include:
+
+ISBN::
+International Standard Book Number, configured based on MARC data
+ISSN::
+International Standard Serial Number, configured based on MARC data
+UPC::
+Universal Product Code, configured based on MARC data
+LCCN::
+Library of Congress Control Number, configured based on MARC data
+TCN::
+Title Control Number, either configured based on MARC data or database ID number depending on your Fulfillment setup
+Call Number (Shelf Browse)::
+Call Number information in the holdings record. Note that this will include all call numbers present in holdings records in the system regardless of call number type (Library of Congress, Dewey, other)
+Item Barcode::
+A barcode attached to a specific item in the system
+
+The Numeric Search also includes a filter for _Search Library_ which will default to your library.
+
+=== Expert Search
+
+If you are familiar with MARC tags and subfields, you can use *Expert Search* to create a set of tags, subfields, and values to search. Click *Add Search Row* to add another search row. Search rows are combined with an implicit AND operator. Click the *X* at the right end of the search row to remove the search row. Note that a MARC search is more resource intensive than a regular search and may be slower to return results. We recommend using this search as a last resort.
+
+The Expert Search also includes a filter for _Search Library_ which will default to your library.
+
+== Browse Search
+
+In *Browse Search*, you can select an index of Titles, Authors, Subjects, or Series and enter search values in the box labeled _Starting With_. This will perform a left-anchored browse search and the results will show your search terms within context in the browse index. The number in parentheses indicates the number of bib records matching the index term. Click on the index term to open a search results page. There is also a _Search Library_ filter on this search which will default to your library.
+
+== Search Results
+
+The *Search Results* gives you a list of titles that match your search parameters. Each title can include multiple formats and editions, if this option was selected at search (this option is selected by default in Fulfillment search). Titles will list format(s) available underneath the title, and if there is more than one bibliographic record represented in the title, this is indicated by a numeral in parentheses following the title.
+
+.Search results screen showing the first result in a keyword search for "lirael"
+image::search-catalog-place-request/search-results.png[]
+
+On the left hand side of the screen are several post-search refinement options, including the ability to change results sorting as well as limit the search results set by author, series, genre, or subject.
+
+[#placing-a-request]
+== Placing a Request
+
+If there are copies available to request, you will see the *Place ILL Request* button on the right side of each title result. Click this button to go to the request form.
+
+.Request form shown after clicking Place ILL Request
+image::search-catalog-place-request/request-form.png[]
+
+The request form will ask you to select some options:
+
+.Requesting party
+Place hold for patron by barcode::
+Enter the barcode of the requesting patron in the box. If you have a Connector enabled, this will allow full automation of the request including automated checkout if it is enabled. If you do not have a Connector enabled, the patron barcode will be attached to the request for informational purposes.
+Place hold for me::
+This will place the hold for your staff user account. Typically this is a proxy account associated with your staff login.
+
+.Pickup location
+- This will default to the library associated with your staff login.
+- You can change the pickup library if needed.
+
+.Notification Options
+- These default to the borrowing library's information.
+
+.Suspend this hold?
+- Select this checkbox to suspend the hold. Optionally, enter a date to activate the request.
+- Suspended holds will not actively search for items unless and until the hold is activated.
+- Note that your administrator may elect to start all holds as suspended in order to allow staff review before the request goes out to the larger system.
+
+.Select your desired format(s)
+- This will show all formats available for request. Select your preferred format(s).
+- You can use CTRL click to select multiple formats.
+- If you do not select a format, your request may be filled with any of the formats listed.
+
+.Select your desired language(s)
+- This will show all languages available for request. Select your preferred language(s).
+- You can use CTRL click to select multiple languages.
+- If you do not select a language, your request may be filled with any of the languages listed.
+
+Click *Submit* to place your request. You will get either a confirmation message or a failure message depending on whether or not your request is successful. 
+
+.Message showing ILL Request was successfully placed for Lirael, daughter of the Clayr
+image::search-catalog-place-request/request-successfully-placed.png[]
+
+Once a request is successfully placed it will be visible in the *Pending Requests* → *xref:pending-requests:index.adoc#requests-by-my-patrons[Requests by My Patrons]* interface.

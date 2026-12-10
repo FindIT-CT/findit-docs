@@ -1,3 +1,9 @@
 = Single Scan
 :description: Official FindIT CT Single Scan User Manual.
 :keywords: FindIT CT, Single Scan, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment
+
+The first tab in the ILL Management Interface is *Single Scan*. When you select the ILL Processing button from the home screen, you will be taken to this tab by default. This tab presents a single scan box for barcode entry. When you scan a barcode, this interface will prompt you for the next logical action to be taken with the item in hand. If more than one action can be taken, those options will be presented as a separate set of buttons.
+
+Capturing requests via the single scan interface will allow items adjacent to the targeted barcode to also fill a request. If library staff can't find the precise targeted copy, another copy on the same metarecord will be able to fill the request. 
+
+In the event of a barcode collision, the staff user will see a modal with item details and action options for each barcode in order to choose the correct item & actions.

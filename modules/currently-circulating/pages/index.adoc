@@ -1,3 +1,40 @@
 = Currently Circulating
 :description: Official FindIT CT Currently Circulating User Manual.
 :keywords: FindIT CT, Currently Circulating, library documentation, staff documentation, Connecticut libraries, Bibliomation, Equinox, Fulfillment, Circulation
+
+The *Currently Circulating* tab will show you items currently checked out in Fulfillment. There are two subtabs, *For My Patrons* and *At Other Libraries*.
+
+== For My Patrons
+
+The *For My Patrons* subtab shows a grid of items that have been borrowed by your patrons and are currently checked out in Fulfillment.  By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the request from the borrowing library's perspective.
+
+.Currently Circulating screen showing the For My Patrons subtab from the perspective of the borrowing library
+image::currently-circulating/for-my-patrons.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+Click the *Actions* menu in the upper right corner and select your desired action, or right-click in a grid row to see the Actions menu.
+
+Available actions are: 
+
+Check Item In::
+this will check in the ILL and initiate a transit to the next library on the request list, or a transit back to the home library if there are no additional requests. It is preferable to use the xref:single-scan:index.adoc[Single Scan] interface for this action.
+Mark Lost By Patron::
+this will mark the ILL as lost by the patron. If configured, this will send a notice to the lending library. It is preferable to use the xref:single-scan:index.adoc[Single Scan] interface for this action.
+
+== At Other Libraries
+
+The *At Other Libraries* subtab shows a grid of items that have been lent by your library and are currently checked out in Fulfillment to their borrowing patrons. By default this grid is ordered by date/time (ascending), but you can re-sort the grid by clicking on any of the column headers. In the screenshot below, this is showing the request from the lending library's perspective.
+
+.Currently Circulating screen showing the At Other Libraries subtab from the perspective of the lending library
+image::currently-circulating/at-other-libraries.png[]
+
+Clicking on a hyperlinked item barcode will open the request in the *Single Scan* interface, and will show details of the request and prompt for the next action (See xref:single-scan:index.adoc[Single Scan] section).
+
+Clicking on a hyperlinked item title will show you a staff view of the bibliographic record and holdings information.
+
+Click the *Actions* menu in the upper right corner and select your desired action, or right-click in a grid row to see the Actions menu.
+
+There are no actions available from this grid.
