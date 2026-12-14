@@ -1,7 +1,7 @@
 {
-  "name": "findit-ct-docs",
+  "name": "requestit-ct-docs",
   "version": "ff-12.0",
-  "description": "Antora documentation site for the FindIT CT User Manual.",
+  "description": "Antora documentation site for the requestIT CT User Manual.",
   "main": "gulpfile.js",
   "scripts": {
     "start": "gulp preview",
