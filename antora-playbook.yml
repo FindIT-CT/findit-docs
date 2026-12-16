@@ -1,5 +1,5 @@
 site:
-  title: FindIT CT User Manual
+  title: requestIT CT User Manual
   start_page: docs::index.adoc
   url: https://localhost:8082
 
