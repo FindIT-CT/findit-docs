@@ -31,45 +31,65 @@ Given an item barcode, the Single Scan tab will display information about the it
 image::single-scan/additional-information.png[This image illustrates the additional request and item information available from the Single Scan screen]
 
 ==== Item Details 
-.shows the following information:
-Barcode::
-the barcode of the item
-Status::
-the status of the item (Available, Checked Out, In Transit, etc.)
-Owning Lib::
- the library that owns the item 
-Title::
-the title associated with the item - the hyperlinked title will open a new tab with a staff catalog view of the title
-Author::
-the author associated with the item
-Call Number::
-the call number associated with the item
-Fulfillment Bib ID::
-the bibliographic ID that Fulfillment uses to identify the record
-Remote ILS Bib ID:: 
-The bibliographic ID from the original (owning) ILS
+
+.Table of information included in the Item Details section
+[cols="1,1"]
+|===
+|Field | Description
+
+|Barcode
+|The barcode of the item
+
+|Status
+|The status of the item (Available, Checked Out, In Transit, etc.)
+
+|Owning Lib
+|The library that owns the item
+
+|Title
+|The title associated with the item - the hyperlinked title will open a new tab with a staff catalog view of the title
+
+|Author
+|The author associated with the item
+
+|Call Number
+|The call number associated with the item
+
+|Fulfillment Bib ID
+|The bibliographic ID that Fulfillment uses to identify the record
+
+|Remote ILS Bib ID
+|The bibliographic ID from the original (owning) ILS
+|===
 
 ==== Transaction Details
-.shows the following information:
-Requesting Patron::
-the name of the patron placing the request
- - If you have a live connection to the source ILS, this will show the patron's name
-- If you do not have a live connection to the source ILS, this will show the staff proxy account name
-Patron Barcode::
-the barcode of the patron placing the request
-- If you have a live connection to the source ILS or entered a patron barcode at the time of request, this will show the patron’s barcode
-- If you do not have a live connection to the source ILS, this will show the staff proxy account barcode
-Requesting Library::
-the library which initiated the request
-Pickup Library:: 
-the library where the requested item will be sent for pickup
-Request Date::
-the date the request was placed
-Capture Date::
-the date the item was “captured” for this request.\
-- A capture is when a specific item is scanned & associated with a specific request.
-ILL Shelf Date::
-the date the item was put on the hold shelf for a patron
+
+.Table of information included in the Transaction Details section
+[cols="1,1"]
+|===
+|Field | Description
+
+|Requesting Patron
+|the name of the patron placing the request footnote:[For the Requesting Patron field, if you have a live connection to the source ILS, this shows the patron's name. Otherwise, it shows the staff proxy account name.]
+
+|Patron Barcode
+|the barcode of the patron placing the request footnote:[For the Patron Barcode field, if you have a live connection to the source ILS or entered a barcode at the time of the request, this shows the patron's barcode. Otherwise, it shows the staff proxy account barcode.]
+
+|Requesting Library
+|the library which initiated the request
+
+|Pickup Library
+|the library where the requested item will be sent for pickup
+
+|Request Date
+|the date the request was placed
+
+|Capture Date
+|the date the item was “captured” for this request. footnote:[A capture is when a specific item is scanned & associated with a specific request.]
+
+|ILL Shelf Date
+|the date the item was put on the hold shelf for a patron
+|===
 
 ==== ILL Blocks for Copy
 
@@ -77,16 +97,23 @@ This section shows any current or former hold blocks on the item. If there are n
 
 A block happens when Disallow item for requests has been set on an item. This list shows the date of the block, the staff member who set the block, the reason for the block, and whether the block is for one request or all requests. If the block is for a single request, the request ID will show in parentheses.
 
-Block reasons and their display values are as follows:
+.Table of block reasons and their display values
+[cols="1,1"]
+|===
+|Block Reason | Display Value
 
-Policy::
-policy
-Targeted Copy or Equivalent Not Found::
-not found
-Incorrectly Targeted or Incorrect Copy::
-incorrect target
-Other Reasons::
-other
+|Policy 
+|policy
+
+|Targeted Copy or Equivalent Not Found 
+|not found
+
+|Incorrectly Targeted or Incorrect Copy 
+|incorrect target
+
+|Other Reasons 
+|other
+|===
 
 [#allow-for-requests]
 ===== Allow for Requests
