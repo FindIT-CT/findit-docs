@@ -1,4 +1,4 @@
-== Returning a Loan
+= Returning a Loan
 
 To return loans, use the same Single Scan tab and scan or type your barcode in the entry box.
 

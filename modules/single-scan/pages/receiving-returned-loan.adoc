@@ -1,4 +1,4 @@
-== Receiving a Returned Loan
+= Receiving a Returned Loan
 
 To receive a returned loan, use the same Single Scan tab and scan or type your barcode in the entry box.
 

@@ -1,4 +1,4 @@
-== Receiving a Loan
+= Receiving a Loan
 
 To receive requests, use the same Single Scan tab and scan or type your barcode in the entry box.
 

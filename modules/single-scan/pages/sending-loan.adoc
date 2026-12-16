@@ -1,4 +1,4 @@
-== Sending a Loan
+= Sending a Loan
 
 Scan your item in the entry box. You shouldn't need to click go if you are using a barcode scanner. If you are using keyboard entry, type the barcode and click Go.
 

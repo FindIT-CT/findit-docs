@@ -1,8 +1,8 @@
-== Alternative Actions & Information
+= Alternative Actions & Information
 
 The Single Scan tab can give you additional information about a request and/or an item, and can also allow you to take alternative actions.
 
-=== Alternative Actions in Single Scan
+== Alternative Actions in Single Scan
 Occasionally, you will scan an item in Single Scan that is in a non-ideal or uncommon state. This can include:
 
 - Receiving an item that you neither own nor for which you have a current request.
@@ -24,13 +24,13 @@ If you receive an item that you own and lent out, but the borrowing library did 
 
 image::single-scan/complete-ill-for-borrower.png[The Single Scan screen showing the option to complete ILL for borrower]
 
-=== Additional Request and Item Information
+== Additional Request and Item Information
 
 Given an item barcode, the Single Scan tab will display information about the item and the current request associated with that barcode. There are four sections which display as follows (clockwise from top left): *Item Details*, *Transaction Details*, *Capture Rejections*, and *ILL Blocks for Copy*.
 
 image::single-scan/additional-information.png[This image illustrates the additional request and item information available from the Single Scan screen]
 
-==== Item Details 
+=== Item Details 
 
 .Table of information included in the Item Details section
 [cols="1,1"]
@@ -62,7 +62,7 @@ image::single-scan/additional-information.png[This image illustrates the additio
 |The bibliographic ID from the original (owning) ILS
 |===
 
-==== Transaction Details
+=== Transaction Details
 
 .Table of information included in the Transaction Details section
 [cols="1,1"]
@@ -91,7 +91,7 @@ image::single-scan/additional-information.png[This image illustrates the additio
 |the date the item was put on the hold shelf for a patron
 |===
 
-==== ILL Blocks for Copy
+=== ILL Blocks for Copy
 
 This section shows any current or former hold blocks on the item. If there are no hold blocks on the copy, you will not see this section.
 
@@ -116,13 +116,13 @@ A block happens when Disallow item for requests has been set on an item. This li
 |===
 
 [#allow-for-requests]
-===== Allow for Requests
+=== Allow for Requests
 
 If the block is for all holds, and it is an item you own, you can select the Allow for requests action in the upper right of the Single Scan interface to reallow requests on that item.
 
 image::single-scan/allow-for-requests.png[Single Scan screen showing the option to Allow for requests on an item that was previously disallowed]
 
-==== Capture Rejections 
+=== Capture Rejections 
 
 This section shows a list of times a request has been retargeted, whether through staff action or due to the retarget interval expiring. The retarget interval is set by your administrator, and after it elapses, a non-captured request will try to find another item. The retarget interval is to ensure that even if action is not taken on a request, the request will still try to find another item.
 
