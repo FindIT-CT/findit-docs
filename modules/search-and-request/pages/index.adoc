@@ -37,6 +37,7 @@ the selected search index contains the search term(s) as a left-anchored search,
 In addition, you can select one or several filters to apply pre-search. Filters are primarily drawn from MARC record data. Filters drawn from MARC data include Item Type, Item Form, Language, Audience, Video Format, Bib Level, Literary Form, and Publication Year.
 
 Other filters include:
+
 Search Library::
 this will default to your library.
 Sort Results::
