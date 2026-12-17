@@ -1,6 +1,6 @@
 site:
   title: requestIT CT User Manual
-  start_page: docs::index.adoc
+  start_page: requestit-docs::index.adoc
   url: https://localhost:8082
 
 content:
@@ -27,3 +27,4 @@ antora:
   extensions:
   - require: '@antora/lunr-extension'
     index_latest_only: true
+  - require: './extensions/validate-metadata.js'
