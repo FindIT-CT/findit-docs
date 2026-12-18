@@ -26,20 +26,32 @@ jobs:
 
       - name: Build and Validate Antora Site
         id: antora-build
-        run: npx antora antora-playbook.yml
+        run: |
+          rm -f validation-errors.json validation-errors.md
+          npx antora antora-playbook.yml
 
       - name: Comment Validation Errors on PR
-        if: failure() && steps.antora-build.outcome == 'failure'
+        if: always() && (steps.antora-build.outcome == 'failure' || steps.antora-build.outcome == 'success')
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('fs');
+            const marker = '<!-- antora-validation-report -->';
+            const { owner, repo } = context.repo;
+            const issue_number = context.issue.number;
+
+            const { data: comments } = await github.rest.issues.listComments({ owner, repo, issue_number });
+            const existing = comments.find(c => c.body.includes(marker));
+
+            let body = null;
             if (fs.existsSync('validation-errors.md')) {
-              const errors = fs.readFileSync('validation-errors.md', 'utf8');
-              await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: context.issue.number,
-                body: `### ❌ Documentation Metadata Validation Failed\n\nPlease fix the following issues:\n\n${errors}`
-              });
+              body = `${marker}\n${fs.readFileSync('validation-errors.md', 'utf8')}`;
+            } else if (existing && steps.antora-build.outcome === 'success') {
+              body = `${marker}\n## ✅ Documentation Validation Passed\n\nAll metadata, image, and link checks are now passing!`;
+            }
+
+            if (body) {
+              await (existing
+                ? github.rest.issues.updateComment({ owner, repo, comment_id: existing.id, body })
+                : github.rest.issues.createComment({ owner, repo, issue_number, body }));
             }

@@ -28,3 +28,6 @@ antora:
   - require: '@antora/lunr-extension'
     index_latest_only: true
   - require: './extensions/validate-metadata.js'
+  - require: './extensions/validate-images.js'
+  - require: './extensions/validate-links.js'
+
